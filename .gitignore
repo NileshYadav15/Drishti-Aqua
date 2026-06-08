@@ -1,0 +1,41 @@
+# Environment variables and sensitive data
+.env
+.env.local
+.env.*.php
+
+# IDE and Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# OS specific files
+Thumbs.db
+.DS_Store
+
+# Session and cache files
+/sessions/
+/cache/
+/tmp/
+
+# Composer dependencies (if using)
+/vendor/
+composer.lock
+
+# Node modules (if using frontend build tools)
+/node_modules/
+npm-debug.log
+
+# Logs
+*.log
+logs/
+
+# Database dumps
+*.sql
+!backend/config/database_setup.sql
+
+# Temporary files
+*.tmp
+.temp/
